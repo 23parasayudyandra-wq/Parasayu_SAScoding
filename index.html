@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OhtoKe - Jajan Logis, Nabung Inovatif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo-wrapper">
+                <div class="logo-icon">O<span class="gold-dot">.</span></div>
+                <span class="logo-text">Ohto<span class="highlight">Ke</span></span>
+            </div>
+            <p class="tagline">Literasi Finansial Dalam Genggaman.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="app-card">
+            <h2>Simulator Jajan & Tabungan</h2>
+            <p class="instruction">Masukkan data harianmu untuk dianalisa oleh engine OhtoKe.</p>
+            
+            <div class="input-group">
+                <label for="income">Uang Saku Harian (Rp)</label>
+                <input type="number" id="income" placeholder="Contoh: 50000" min="0">
+            </div>
+
+            <div class="input-group">
+                <label for="expense">Total Jajan Harian (Rp)</label>
+                <input type="number" id="expense" placeholder="Contoh: 30000" min="0">
+            </div>
+
+            <button id="analyze-btn" class="main-btn">Analisa Logika Finansial</button>
+        </section>
+
+        <section id="result-card" class="app-card hidden">
+            <h3>Hasil Analisis OhtoKe</h3>
+            <hr class="divider">
+            <div id="status-container">
+                <p id="status-text"></p>
+                <p id="savings-text"></p>
+            </div>
+            
+            <div class="simulation-group">
+                <label for="target-item">Barang Impian (Contoh: HP Baru)</label>
+                <input type="text" id="target-item" placeholder="Contoh: HP Baru">
+                
+                <label for="target-price">Harga Barang (Rp)</label>
+                <input type="number" id="target-price" placeholder="Contoh: 3000000" min="0">
+                
+                <button id="simulate-btn" class="secondary-btn">Hitung Simulasi Nabung</button>
+            </div>
+            
+            <p id="simulation-result" class="important-text"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 OhtoKe. Alat Tenang untuk Berkreasi & Inovasi Finansial.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

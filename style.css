@@ -1,0 +1,214 @@
+/* --- Reset & General --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(to bottom right, #051937, #004d7a); /* Gradasi Biru Tenang */
+    color: #fdfbfb; /* Putih kebiruan */
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* --- Header & Logo --- */
+header {
+    background-color: rgba(5, 25, 55, 0.9);
+    padding: 15px 0;
+    border-bottom: 2px solid #F5E6CA; /* Aksen Emas Putih */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Logo Kreatif berbasis CSS */
+.logo-icon {
+    width: 45px;
+    height: 45px;
+    background-color: #004d7a;
+    border: 2px solid #F5E6CA;
+    border-radius: 12px;                
+    color: #F5E6CA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 26px;
+    box-shadow: 0 0 15px rgba(245, 230, 202, 0.2);
+    position: relative;
+}
+
+.gold-dot {
+    color: #fdfbfb;
+    position: absolute;
+    right: 5px;
+    bottom: 0px;
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: 700;
+    color: #fdfbfb;
+    letter-spacing: 1px;
+}
+
+.logo-text .highlight {
+    color: #F5E6CA; /* Emas Putih */
+}
+
+.tagline {
+    font-size: 13px;
+    color: #a8b2d1;
+    margin-top: 2px;
+}
+
+/* --- App Cards --- */
+.app-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 16px;
+    margin-top: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(245, 230, 202, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+h2, h3 {
+    color: #F5E6CA;
+    margin-bottom: 15px;
+}
+
+.instruction {
+    color: #a8b2d1;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.divider {
+    border: 0;
+    border-top: 1px solid rgba(245, 230, 202, 0.2);
+    margin: 20px 0;
+}
+
+/* --- Inputs --- */
+.input-group, .simulation-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #fdfbfb;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #008793;
+    background-color: rgba(5, 25, 55, 0.5);
+    color: #F5E6CA;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #F5E6CA;
+    box-shadow: 0 0 10px rgba(245, 230, 202, 0.2);
+}
+
+/* --- Buttons --- */
+button {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    font-family: inherit;
+}
+
+.main-btn {
+    background-color: #F5E6CA;                
+    color: #051937;
+}
+
+.main-btn:hover {
+    background-color: #fdfbfb;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(245, 230, 202, 0.3);
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: #F5E6CA;
+    border: 1px solid #F5E6CA;
+    margin-top: 15px;
+}
+
+.secondary-btn:hover {
+    background-color: rgba(245, 230, 202, 0.1);
+}
+
+/* --- Results --- */
+#status-text {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.boros { color: #ff6b6b; }                
+.hemat { color: #64ffda; }                
+
+.important-text {
+    background-color: rgba(245, 230, 202, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    color: #fdfbfb;
+    font-weight: 600;
+    border-left: 4px solid #F5E6CA;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+    color: #8892b0;
+    font-size: 13px;
+}
+
+/* --- Responsiveness --- */
+@media (max-width: 480px) {
+    .app-card {
+        padding: 20px;
+    }
+    .logo-text {
+        font-size: 22px;
+    }
+}
